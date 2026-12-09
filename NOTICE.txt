@@ -121,7 +121,7 @@ jest-regex-util under the MIT license.
 @types/yargs under the MIT license.
 @types/yargs-parser under the MIT license.
 @types/stack-utils under the MIT license.
-graceful-fs under the ISC license.
+graceful-fs under the BlueOak-1.0.0 license.
 micromatch under the MIT license.
 picomatch under the MIT license.
 braces under the MIT license.
@@ -147,6 +147,7 @@ ignore under the MIT license.
 debug under the MIT license.
 ms under the MIT license.
 minimatch under the BlueOak-1.0.0 license.
+@isaacs/nonrecursive-glob-match under the BlueOak-1.0.0 license.
 brace-expansion under the MIT license.
 balanced-match under the MIT license.
 concat-map under the MIT license.
@@ -240,6 +241,7 @@ aws-cdk-lib under the Apache-2.0 license.
 @aws-cdk/cloud-assembly-api under the Apache-2.0 license.
 @aws-cdk/cloud-assembly-schema under the Apache-2.0 license.
 jsonschema under the MIT license.
+json-source-map under the MIT license.
 @aws/cloudformation-validate under the Apache-2.0 license.
 @balena/dockerignore under the Apache-2.0 license.
 case under the MIT license.

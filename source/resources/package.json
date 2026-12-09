@@ -1,6 +1,6 @@
 {
   "name": "quota-monitor",
-  "version": "6.3.16",
+  "version": "6.3.17",
   "description": "cdk resources to provision needed infrastructure",
   "author": {
     "name": "Amazon Web Services",
@@ -24,7 +24,7 @@
     "@aws-cdk/aws-servicecatalogappregistry-alpha": "^2.246.0-alpha.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.0.3",
-    "aws-cdk": "^2.1133.0",
+    "aws-cdk": "^2.1149.0",
     "aws-cdk-lib": "^2.265.0",
     "cdk-nag": "^2.37.55",
     "constructs": "^10.4.4",
