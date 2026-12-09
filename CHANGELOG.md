@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.3.17] - 2026-12-09
+
+### Fixed
+
+- Updated dependencies to address [CVE-2026-137199](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
+- Updated dependencies to address [CVE-2026-137198](https://github.com/advisories/GHSA-m6qr-m48x-3xhh)
+- Updated dependencies to address [CVE-2026-126066](https://github.com/advisories/GHSA-474x-hrwr-fgx4)
+- Updated dependencies to address [CVE-2026-141469](https://github.com/advisories/GHSA-7cfw-w2rf-f3jc)
+- Updated dependencies to address [CVE-2026-110816](https://github.com/advisories/GHSA-6pq8-jhm2-2vcw)
+
 ## [6.3.16] - 2026-10-20
 
 ### Fixed
