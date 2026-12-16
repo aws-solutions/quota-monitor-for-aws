@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.3.18] - 2026-12-16
+
+### Fixed
+
+- Updated dependencies to address [CVE-2026-141514](https://github.com/advisories/GHSA-3924-r96c-gp9w)
+
 ## [6.3.17] - 2026-12-09
 
 ### Fixed
